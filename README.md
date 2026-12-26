@@ -38,7 +38,8 @@ g++ clean_cbc.cpp -o clean_cbc
 * Build validated model in MSc Thesis
 
 ## Goal
-MSc Thesis → MLS(ASCP) + MCAT → OPT Company for AI Lab Diagnostics → MD/PhD
+Advance computational health data science during my MSc Thesis by developing validated, 
+multi-biomarker predictive models for clinical laboratory diagnostics and infectious disease risk.
 
 ## License
 Copyright © 2026 Emmanuel Kwame Samoah. All Rights Reserved. See LICENSE file.
