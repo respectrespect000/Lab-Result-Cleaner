@@ -22,8 +22,8 @@ My contribution was sample collection, laboratory analysis, and drafting of the 
 * Flags: Female Hb < 12.0 = ANEMIA, Male Hb < 13.0 = ANEMIA, Hb > 17.0 = HIGH, else Normal. Missing Hb = MISSING.
 
 ## What This Demo Does NOT Contain
-This demo does NOT contain my full research, my BMC paper data, or my future company IP.
-Those are kept in a separate private repository.
+This demo uses synthetic sample data only and does not contain restricted clinical datasets or 
+unpublished manuscript data from my *BMC Infectious Diseases* study.
 
 ## How To Run
 
